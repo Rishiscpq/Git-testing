@@ -1,0 +1,154 @@
+{
+  "category": "bm_config_rule",
+  "action": "modify",
+  "id": "53398663",
+  "ref_type": "Model",
+  "ref_var_name": "allEquipment:customisedOfficeFurniture:furniture:desk",
+  "name": {
+    "en": "Color Constraint",
+    "de": "",
+    "fr": "",
+    "es": "",
+    "it": "",
+    "ar_SA": "",
+    "zh_CN": "",
+    "zh_TW": "",
+    "cs_CZ": "",
+    "da_DK": "",
+    "nl_NL": "",
+    "fi_FI": "",
+    "fr_CA": "",
+    "iw_IL": "",
+    "hu_HU": "",
+    "ja_JP": "",
+    "ko_KR": "",
+    "pl_PL": "",
+    "pt_BR": "",
+    "ru_RU": "",
+    "sv_SE": "",
+    "no_NO": "",
+    "ro_RO": "",
+    "tr_TR": ""
+  },
+  "variable_name": "colorConstraint",
+  "description": {
+    "en": "",
+    "de": "",
+    "fr": "",
+    "es": "",
+    "it": "",
+    "ar_SA": "",
+    "zh_CN": "",
+    "zh_TW": "",
+    "cs_CZ": "",
+    "da_DK": "",
+    "nl_NL": "",
+    "fi_FI": "",
+    "fr_CA": "",
+    "iw_IL": "",
+    "hu_HU": "",
+    "ja_JP": "",
+    "ko_KR": "",
+    "pl_PL": "",
+    "pt_BR": "",
+    "ru_RU": "",
+    "sv_SE": "",
+    "no_NO": "",
+    "ro_RO": "",
+    "tr_TR": ""
+  },
+  "rule_area": "Configuration",
+  "rule_type": "Constraints",
+  "condition_type": "Always True",
+  "condition_function": {
+    "function_script": ""
+  },
+  "detail_type": "",
+  "detail_function": {
+    "function_script": ""
+  },
+  "comments_type": "",
+  "comments": "",
+  "comments_function": {
+    "function_script": ""
+  },
+  "start_date": "",
+  "end_date": "",
+  "status": "Active",
+  "order_number": "1",
+  "rule_format": "",
+  "condition_expression": "",
+  "action_type": "Standard",
+  "query": "",
+  "is_ajax": "true",
+  "bom_config_function_id": "-1",
+  "bom_variable_name": "",
+  "process_variable_name": "",
+  "action_rule_input_list": {
+    "action_rule_input": {
+      "attribute": {
+        "variable_name": "material",
+        "category": "Configurable Attributes"
+      },
+      "guid": "3702091a-7811-426f-b934-cc1b727a70ca",
+      "system_config_metadata": ""
+    }
+  },
+  "action_list": {
+    "action": {
+      "action_type": "Advanced",
+      "attribute": {
+        "variable_name": "color",
+        "category": "Configurable Attributes"
+      },
+      "operator1": "=",
+      "value1": "",
+      "operator2": "",
+      "value2": "",
+      "action_function": {
+        "function_script": "returnStr = \"\";\n\nif(material == \"Wood\"){\n\treturnStr = \"|^|Tan|^|Brown\";\n}\nelif(material == \"Metal\"){\n\treturnStr = \"|^|Black|^|Blue\";\n}\nelif(material == \"PVC\"){\n\treturnStr = \"|^|White|^|Blue\";\n}\nelif(material == \"Glass\"){\n\treturnStr = \"|^|Black|^|White\";\n}\nreturn returnStr;"
+      },
+      "set_type": "None",
+      "comments_type": "Simple",
+      "comments": {
+        "en": "Color Unavailable for the selected Material. Please, Choose another color",
+        "de": "",
+        "fr": "",
+        "es": "",
+        "it": "",
+        "ar_SA": "",
+        "zh_CN": "",
+        "zh_TW": "",
+        "cs_CZ": "",
+        "da_DK": "",
+        "nl_NL": "",
+        "fi_FI": "",
+        "fr_CA": "",
+        "iw_IL": "",
+        "hu_HU": "",
+        "ja_JP": "",
+        "ko_KR": "",
+        "pl_PL": "",
+        "pt_BR": "",
+        "ru_RU": "",
+        "sv_SE": "",
+        "no_NO": "",
+        "ro_RO": "",
+        "tr_TR": ""
+      },
+      "comments_function": {
+        "function_script": ""
+      },
+      "constraint_type": "Allow",
+      "guid": "629cb044-3c4f-4993-a30a-2811d14a7d6f",
+      "constrain_all": "0",
+      "constraint_display_override": "REMOVED",
+      "value_type": "Advanced",
+      "filter_attribute": "-1",
+      "formula": "",
+      "property": "",
+      "filter_property": "",
+      "property_values": ""
+    }
+  }
+}

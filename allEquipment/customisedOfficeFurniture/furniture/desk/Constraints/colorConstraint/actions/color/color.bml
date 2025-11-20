@@ -1,0 +1,15 @@
+returnStr = "";
+
+if(material == "Wood"){
+	returnStr = "|^|Tan|^|Brown";
+}
+elif(material == "Metal"){
+	returnStr = "|^|Black|^|Blue";
+}
+elif(material == "PVC"){
+	returnStr = "|^|White|^|Blue";
+}
+elif(material == "Glass"){
+	returnStr = "|^|Black|^|White";
+}
+return returnStr;

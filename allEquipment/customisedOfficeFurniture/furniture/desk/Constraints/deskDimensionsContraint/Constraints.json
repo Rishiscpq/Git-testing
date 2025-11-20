@@ -1,0 +1,308 @@
+{
+  "category": "bm_config_rule",
+  "action": "modify",
+  "id": "53432329",
+  "ref_type": "Model",
+  "ref_var_name": "allEquipment:customisedOfficeFurniture:furniture:desk",
+  "name": {
+    "en": "Desk Dimensions Contraint",
+    "de": "",
+    "fr": "",
+    "es": "",
+    "it": "",
+    "ar_SA": "",
+    "zh_CN": "",
+    "zh_TW": "",
+    "cs_CZ": "",
+    "da_DK": "",
+    "nl_NL": "",
+    "fi_FI": "",
+    "fr_CA": "",
+    "iw_IL": "",
+    "hu_HU": "",
+    "ja_JP": "",
+    "ko_KR": "",
+    "pl_PL": "",
+    "pt_BR": "",
+    "ru_RU": "",
+    "sv_SE": "",
+    "no_NO": "",
+    "ro_RO": "",
+    "tr_TR": ""
+  },
+  "variable_name": "deskDimensionsContraint",
+  "description": {
+    "en": "",
+    "de": "",
+    "fr": "",
+    "es": "",
+    "it": "",
+    "ar_SA": "",
+    "zh_CN": "",
+    "zh_TW": "",
+    "cs_CZ": "",
+    "da_DK": "",
+    "nl_NL": "",
+    "fi_FI": "",
+    "fr_CA": "",
+    "iw_IL": "",
+    "hu_HU": "",
+    "ja_JP": "",
+    "ko_KR": "",
+    "pl_PL": "",
+    "pt_BR": "",
+    "ru_RU": "",
+    "sv_SE": "",
+    "no_NO": "",
+    "ro_RO": "",
+    "tr_TR": ""
+  },
+  "rule_area": "Configuration",
+  "rule_type": "Constraints",
+  "condition_type": "Always True",
+  "condition_function": {
+    "function_script": ""
+  },
+  "detail_type": "",
+  "detail_function": {
+    "function_script": ""
+  },
+  "comments_type": "",
+  "comments": "",
+  "comments_function": {
+    "function_script": ""
+  },
+  "start_date": "",
+  "end_date": "",
+  "status": "Active",
+  "order_number": "2",
+  "rule_format": "",
+  "condition_expression": "",
+  "action_type": "Standard",
+  "query": "",
+  "is_ajax": "true",
+  "bom_config_function_id": "-1",
+  "bom_variable_name": "",
+  "process_variable_name": "",
+  "action_rule_input_list": {
+    "action_rule_input": [
+      {
+        "attribute": {
+          "variable_name": "roomLength",
+          "category": "Configurable Attributes"
+        },
+        "guid": "23e8d147-e7e5-4277-9a57-7050d38591c3",
+        "system_config_metadata": ""
+      },
+      {
+        "attribute": {
+          "variable_name": "roomDepth",
+          "category": "Configurable Attributes"
+        },
+        "guid": "3d995d31-ef71-43bc-9322-784f0d0b941f",
+        "system_config_metadata": ""
+      },
+      {
+        "attribute": {
+          "variable_name": "roomWidth",
+          "category": "Configurable Attributes"
+        },
+        "guid": "b38d5155-ccfe-46d1-8cd8-cd8a78c6640e",
+        "system_config_metadata": ""
+      },
+      {
+        "attribute": {
+          "variable_name": "deskLength",
+          "category": "Configurable Attributes"
+        },
+        "guid": "5aac74df-c764-4d12-badf-53aab3a17382",
+        "system_config_metadata": ""
+      },
+      {
+        "attribute": {
+          "variable_name": "deskDepth",
+          "category": "Configurable Attributes"
+        },
+        "guid": "b7693a3d-75f8-41a3-b47a-8e5595db8440",
+        "system_config_metadata": ""
+      },
+      {
+        "attribute": {
+          "variable_name": "deskWidth",
+          "category": "Configurable Attributes"
+        },
+        "guid": "8bd88834-24e7-4b16-9fd5-92102cf2ec43",
+        "system_config_metadata": ""
+      }
+    ]
+  },
+  "action_list": {
+    "action": [
+      {
+        "action_type": "Advanced",
+        "attribute": {
+          "variable_name": "deskLength",
+          "category": "Configurable Attributes"
+        },
+        "operator1": "=",
+        "value1": "",
+        "operator2": "",
+        "value2": "",
+        "action_function": {
+          "function_script": "if(deskLength >= roomLength*12){\n\treturn deskLength;\n}\n\nreturn 0.0;"
+        },
+        "set_type": "None",
+        "comments_type": "Simple",
+        "comments": {
+          "en": "The Desk length need to be less than room length",
+          "de": "",
+          "fr": "",
+          "es": "",
+          "it": "",
+          "ar_SA": "",
+          "zh_CN": "",
+          "zh_TW": "",
+          "cs_CZ": "",
+          "da_DK": "",
+          "nl_NL": "",
+          "fi_FI": "",
+          "fr_CA": "",
+          "iw_IL": "",
+          "hu_HU": "",
+          "ja_JP": "",
+          "ko_KR": "",
+          "pl_PL": "",
+          "pt_BR": "",
+          "ru_RU": "",
+          "sv_SE": "",
+          "no_NO": "",
+          "ro_RO": "",
+          "tr_TR": ""
+        },
+        "comments_function": {
+          "function_script": ""
+        },
+        "constraint_type": "Constraint",
+        "guid": "44117f2c-09a1-426f-8a17-4baf951f0de0",
+        "constrain_all": "0",
+        "constraint_display_override": "NO_OVERRIDE",
+        "value_type": "Simple",
+        "filter_attribute": "-1",
+        "formula": "",
+        "property": "",
+        "filter_property": "",
+        "property_values": ""
+      },
+      {
+        "action_type": "Advanced",
+        "attribute": {
+          "variable_name": "deskDepth",
+          "category": "Configurable Attributes"
+        },
+        "operator1": "=",
+        "value1": "",
+        "operator2": "",
+        "value2": "",
+        "action_function": {
+          "function_script": "if(deskDepth >= roomDepth*12){\n\treturn deskDepth;\n}\n\nreturn 0.0;"
+        },
+        "set_type": "None",
+        "comments_type": "Simple",
+        "comments": {
+          "en": "Invalid selection",
+          "de": "",
+          "fr": "",
+          "es": "",
+          "it": "",
+          "ar_SA": "",
+          "zh_CN": "",
+          "zh_TW": "",
+          "cs_CZ": "",
+          "da_DK": "",
+          "nl_NL": "",
+          "fi_FI": "",
+          "fr_CA": "",
+          "iw_IL": "",
+          "hu_HU": "",
+          "ja_JP": "",
+          "ko_KR": "",
+          "pl_PL": "",
+          "pt_BR": "",
+          "ru_RU": "",
+          "sv_SE": "",
+          "no_NO": "",
+          "ro_RO": "",
+          "tr_TR": ""
+        },
+        "comments_function": {
+          "function_script": ""
+        },
+        "constraint_type": "Constraint",
+        "guid": "5c8161bb-900b-412c-a550-b88fb2b7ab95",
+        "constrain_all": "0",
+        "constraint_display_override": "NO_OVERRIDE",
+        "value_type": "Simple",
+        "filter_attribute": "-1",
+        "formula": "",
+        "property": "",
+        "filter_property": "",
+        "property_values": ""
+      },
+      {
+        "action_type": "Advanced",
+        "attribute": {
+          "variable_name": "deskWidth",
+          "category": "Configurable Attributes"
+        },
+        "operator1": "=",
+        "value1": "",
+        "operator2": "",
+        "value2": "",
+        "action_function": {
+          "function_script": "if(deskWidth >= roomWidth*12){\n\treturn deskWidth;\n}\n\nreturn 0.0;"
+        },
+        "set_type": "None",
+        "comments_type": "Simple",
+        "comments": {
+          "en": "Invalid selection",
+          "de": "",
+          "fr": "",
+          "es": "",
+          "it": "",
+          "ar_SA": "",
+          "zh_CN": "",
+          "zh_TW": "",
+          "cs_CZ": "",
+          "da_DK": "",
+          "nl_NL": "",
+          "fi_FI": "",
+          "fr_CA": "",
+          "iw_IL": "",
+          "hu_HU": "",
+          "ja_JP": "",
+          "ko_KR": "",
+          "pl_PL": "",
+          "pt_BR": "",
+          "ru_RU": "",
+          "sv_SE": "",
+          "no_NO": "",
+          "ro_RO": "",
+          "tr_TR": ""
+        },
+        "comments_function": {
+          "function_script": ""
+        },
+        "constraint_type": "Constraint",
+        "guid": "3027e97d-7563-448c-90c6-7ebfd776e3fe",
+        "constrain_all": "0",
+        "constraint_display_override": "NO_OVERRIDE",
+        "value_type": "Simple",
+        "filter_attribute": "-1",
+        "formula": "",
+        "property": "",
+        "filter_property": "",
+        "property_values": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+if(deskDepth >= roomDepth*12){
+	return deskDepth;
+}
+
+return 0.0;

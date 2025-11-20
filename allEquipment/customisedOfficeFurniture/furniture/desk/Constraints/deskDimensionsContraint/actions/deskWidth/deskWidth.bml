@@ -1,0 +1,5 @@
+if(deskWidth >= roomWidth*12){
+	return deskWidth;
+}
+
+return 0.0;
